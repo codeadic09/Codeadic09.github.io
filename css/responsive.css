@@ -142,26 +142,17 @@
         margin: 0 auto;
     }
 
-    /* Featured Project Mobile */
-    .featured-title {
-        font-size: 1.5rem;
+    .project-modal-overlay {
+        padding: 1rem;
     }
 
-    .featured-content {
-        padding: 1.5rem;
-    }
-
-    .featured-description {
-        font-size: 0.95rem;
-    }
-
-    .aora-modal {
+    .project-modal {
         padding: 1.5rem;
         max-height: 85vh;
     }
 
-    .aora-modal-header h2 {
-        font-size: 1.5rem;
+    .project-modal-header h2 {
+        font-size: 1.45rem;
     }
 
     /* Experience */

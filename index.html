@@ -87,6 +87,7 @@
                     Experience
                 </a>
             </li>
+            </li>
             <li>
                 <a href="#contact" class="mobile-link">
                     <i class="ph ph-chat-circle-dots"></i>
@@ -260,84 +261,6 @@
         <div class="container">
             <h2 class="section-title">Projects</h2>
 
-            <!-- ⭐ Featured Project — AORA AI -->
-            <div class="featured-project" id="featuredAora">
-                <div class="featured-label">
-                    <span class="featured-badge">⭐ Featured Project</span>
-                    <span class="featured-status">R&D — Ongoing</span>
-                </div>
-                <div class="featured-layout">
-                    <div class="featured-image">
-                        <picture>
-                            <source media="(max-width: 768px)" srcset="assets/images/AORA mobile image.png">
-                            <img src="assets/images/Project AORA desktop.png" alt="AORA AI — Autonomous Offline Reasoning Agent">
-                        </picture>
-                    </div>
-                    <div class="featured-content">
-                        <h3 class="featured-title">AORA AI</h3>
-                        <p class="featured-full-form">Autonomous Offline Reasoning Agent</p>
-                        <p class="featured-description">
-                            A privacy-first, offline AI workspace companion designed to help users continue exactly where they left off. Focused on workspace continuity, contextual memory, and natural voice interaction all on-device.
-                        </p>
-                        <div class="featured-research-areas">
-                            <span class="featured-area">Workspace Memory</span>
-                            <span class="featured-area">Voice Interaction</span>
-                            <span class="featured-area">Context Engine</span>
-                            <span class="featured-area">Offline-First</span>
-                            <span class="featured-area">Privacy-First</span>
-                        </div>
-                        <button class="btn btn-primary featured-learn-more" onclick="document.getElementById('aoraModal').classList.add('active')">
-                            Learn More <i class="ph-arrow-up-right"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- AORA Modal -->
-            <div class="aora-modal-overlay" id="aoraModal">
-                <div class="aora-modal">
-                    <button class="aora-modal-close" onclick="document.getElementById('aoraModal').classList.remove('active')">
-                        <i class="ph-x"></i>
-                    </button>
-                    <div class="aora-modal-header">
-                        <h2>AORA AI</h2>
-                        <p class="featured-full-form">Autonomous Offline Reasoning Agent</p>
-                        <span class="featured-status" style="margin-top: 0.5rem;">Research & Development — Ongoing</span>
-                    </div>
-                    <div class="aora-modal-body">
-                        <div class="aora-modal-section">
-                            <h4>Vision</h4>
-                            <p>AORA AI is being designed as an intelligent workspace companion that operates entirely on-device. The goal is to create a system that understands your work context, remembers where you left off, and helps you resume seamlessly without sending any data to the cloud.</p>
-                        </div>
-                        <div class="aora-modal-section">
-                            <h4>Current Research Areas</h4>
-                            <ul>
-                                <li><strong>Workspace Memory</strong> — Exploring methods to capture and reconstruct user workspace state across sessions</li>
-                                <li><strong>Voice Interaction</strong> — Investigating natural language voice commands for hands-free workspace control</li>
-                                <li><strong>Context Engine</strong> — Building a local context graph that tracks relationships between files, tasks, and workflows</li>
-                                <li><strong>Offline-First Architecture</strong> — Designing all processing to run locally with zero cloud dependency</li>
-                                <li><strong>Privacy-First Design</strong> — Ensuring all user data remains on-device with no external telemetry</li>
-                            </ul>
-                        </div>
-                        <div class="aora-modal-section">
-                            <h4>Technology Stack (Planned)</h4>
-                            <div class="featured-research-areas">
-                                <span class="featured-area">Python</span>
-                                <span class="featured-area">Local LLMs</span>
-                                <span class="featured-area">Vector DB</span>
-                                <span class="featured-area">Whisper</span>
-                                <span class="featured-area">SQLite</span>
-                                <span class="featured-area">Electron / Tauri</span>
-                            </div>
-                        </div>
-                        <div class="aora-modal-section">
-                            <h4>Status</h4>
-                            <p>This project is currently in early-stage research and development. No public release is available yet. The focus is on validating core concepts and building foundational prototypes.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
             <div class="projects-grid">
 
                 <!-- Project 1 -->
@@ -356,9 +279,14 @@
                             <span class="tag"
                                 style="border-color: var(--primary-color); background: transparent;">Planned: AI</span>
                         </div>
-                        <a href="https://erp-cgei.onrender.com/" class="project-link" target="_blank">
-                            View Project <i class="ph-arrow-up-right"></i>
-                        </a>
+                        <div class="project-actions">
+                            <a href="https://erp-cgei.onrender.com/" class="project-link" target="_blank">
+                                View Project <i class="ph-arrow-up-right"></i>
+                            </a>
+                            <button type="button" class="project-learned-btn" data-modal-target="erpModal">
+                                What Learned
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -376,10 +304,15 @@
                             <span class="tag">Python Flask</span>
                             <span class="tag">MySQL</span>
                         </div>
-                        <a href="https://github.com/codeadic09/real-time-chatbox-messenger.git" class="project-link"
-                            target="_blank">
-                            View Project <i class="ph-arrow-up-right"></i>
-                        </a>
+                        <div class="project-actions">
+                            <a href="https://github.com/codeadic09/real-time-chatbox-messenger.git" class="project-link"
+                                target="_blank">
+                                View Project <i class="ph-arrow-up-right"></i>
+                            </a>
+                            <button type="button" class="project-learned-btn" data-modal-target="messengerModal">
+                                What Learned
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -397,72 +330,126 @@
                             <span class="tag">OpenCV</span>
                             <span class="tag">Machine Learning</span>
                         </div>
-                        <a href="https://github.com/codeadic09/Live-Face-Detection.git" class="project-link"
-                            target="_blank">
-                            View Project <i class="ph-arrow-up-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/project-1.png" alt="Gamified Learning Platform">
-                    </div>
-                    <div class="project-info">
-                        <h3>Gamified Learning Platform</h3>
-                        <p>Engaging educational platform that makes learning fun and interactive through game mechanics
-                            and real-time feedback.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML/CSS</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">Firebase</span>
+                        <div class="project-actions">
+                            <a href="https://github.com/codeadic09/Live-Face-Detection.git" class="project-link"
+                                target="_blank">
+                                View Project <i class="ph-arrow-up-right"></i>
+                            </a>
+                            <button type="button" class="project-learned-btn" data-modal-target="faceModal">
+                                What Learned
+                            </button>
                         </div>
-                        <a href="https://github.com/codeadic09/SIH" class="project-link" target="_blank">
-                            View Project <i class="ph-arrow-up-right"></i>
-                        </a>
                     </div>
                 </div>
 
-                <!-- Project 5 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/project5.jpeg" alt="Widget application">
+            </div>
+
+            <!-- AI Powered ERP System "What Learned" Modal -->
+            <div class="project-modal-overlay" id="erpModal" role="dialog" aria-modal="true" aria-labelledby="erpModalTitle">
+                <div class="project-modal">
+                    <button type="button" class="project-modal-close" aria-label="Close modal">
+                        <i class="ph-x"></i>
+                    </button>
+                    <div class="project-modal-header">
+                        <h2 id="erpModalTitle">AI Powered ERP System</h2>
+                        <p class="project-modal-subtitle">What I Learned</p>
                     </div>
-                    <div class="project-info">
-                        <h3>Simple Days Calculator Android</h3>
-                        <p>Simple Android application to calculate the number of days you completed for your target</p>
-                        <div class="project-tags">
-                            <span class="tag">Kotlin</span>
-                            <span class="tag">java</span>
-                            <span class="tag">Android Studio</span>
+                    <div class="project-modal-body">
+                        <div class="project-modal-section">
+                            <h4>Database and SQL</h4>
+                            <ul>
+                                <li>Learned how to store and organize student, teacher, and college records in tables.</li>
+                                <li>Practiced basic SQL commands to add, view, update, and remove data.</li>
+                            </ul>
                         </div>
-                        <a href="https://github.com/codeadic09/Widget.git" class="project-link" target="_blank">
-                            View Project <i class="ph-arrow-up-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/Project-3.png" alt="Portfolio Dashboard">
-                    </div>
-                    <div class="project-info">
-                        <h3>Portfolio Website</h3>
-                        <p>Modern, responsive portfolio with smooth animations and clean design showcasing technical
-                            projects.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML/CSS</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">GSAP</span>
+                        <div class="project-modal-section">
+                            <h4>System Design</h4>
+                            <ul>
+                                <li>Learned how different modules like attendance, fees, and notices work together in one place.</li>
+                                <li>Built separate views and access for admins, teachers, and students.</li>
+                            </ul>
                         </div>
-                        <a href="https://github.com/codeadic09/my-website.git" class="project-link" target="_blank">
-                            View Project <i class="ph-arrow-up-right"></i>
-                        </a>
+                        <div class="project-modal-section">
+                            <h4>Web and Hosting</h4>
+                            <ul>
+                                <li>Connected the website frontend to the backend database so changes save properly.</li>
+                                <li>Deployed the web app online so anyone can open and use it from a browser.</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
+            </div>
 
+            <!-- Messenger Box "What Learned" Modal -->
+            <div class="project-modal-overlay" id="messengerModal" role="dialog" aria-modal="true" aria-labelledby="messengerModalTitle">
+                <div class="project-modal">
+                    <button type="button" class="project-modal-close" aria-label="Close modal">
+                        <i class="ph-x"></i>
+                    </button>
+                    <div class="project-modal-header">
+                        <h2 id="messengerModalTitle">Messenger Box</h2>
+                        <p class="project-modal-subtitle">What I Learned</p>
+                    </div>
+                    <div class="project-modal-body">
+                        <div class="project-modal-section">
+                            <h4>Database and SQL</h4>
+                            <ul>
+                                <li>Learned how to create tables for users and chat messages.</li>
+                                <li>Used simple SQL commands to save new messages, load old chats, update details, and delete data.</li>
+                            </ul>
+                        </div>
+                        <div class="project-modal-section">
+                            <h4>Cloud and Database</h4>
+                            <ul>
+                                <li>Learned how to connect the Flask app to an online cloud database.</li>
+                                <li>Handled user login and signup by checking saved user details in the database.</li>
+                            </ul>
+                        </div>
+                        <div class="project-modal-section">
+                            <h4>Messaging System</h4>
+                            <ul>
+                                <li>Learned how messages are sent from one user to another and saved with time and sender details.</li>
+                                <li>Updated the chat screen smoothly so new messages appear without refreshing the whole page.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Face Recognition "What Learned" Modal -->
+            <div class="project-modal-overlay" id="faceModal" role="dialog" aria-modal="true" aria-labelledby="faceModalTitle">
+                <div class="project-modal">
+                    <button type="button" class="project-modal-close" aria-label="Close modal">
+                        <i class="ph-x"></i>
+                    </button>
+                    <div class="project-modal-header">
+                        <h2 id="faceModalTitle">Live Face Recognition</h2>
+                        <p class="project-modal-subtitle">What I Learned</p>
+                    </div>
+                    <div class="project-modal-body">
+                        <div class="project-modal-section">
+                            <h4>Camera and Image Basics</h4>
+                            <ul>
+                                <li>Learned how to open a live webcam feed in Python using OpenCV.</li>
+                                <li>Learned how images are read frame by frame and prepared for face detection.</li>
+                            </ul>
+                        </div>
+                        <div class="project-modal-section">
+                            <h4>Face Detection and Matching</h4>
+                            <ul>
+                                <li>Learned how the program finds faces in a video frame and matches them with saved faces.</li>
+                                <li>Tested how lighting and camera angle affect recognition accuracy.</li>
+                            </ul>
+                        </div>
+                        <div class="project-modal-section">
+                            <h4>Live Output</h4>
+                            <ul>
+                                <li>Learned how to draw boxes and show names live on the video screen smoothly.</li>
+                                <li>Organized the code to save new face data and recognize people automatically.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

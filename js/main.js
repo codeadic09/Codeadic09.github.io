@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initSmoothScroll();
     initScrollEffects();
     initProjectLinks();
-    initAoraModal();
+    initProjectModals();
 });
 
 // ========== PRELOADER ========== //
@@ -236,22 +236,41 @@ const optimizedScroll = throttle(() => {
 
 window.addEventListener('scroll', optimizedScroll);
 
-// ========== AORA MODAL ========== //
-function initAoraModal() {
-    const overlay = document.getElementById('aoraModal');
-    if (!overlay) return;
+// ========== PROJECT MODALS ========== //
+function initProjectModals() {
+    const triggers = document.querySelectorAll('[data-modal-target]');
+    if (!triggers.length) return;
 
-    // Close on Escape key
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && overlay.classList.contains('active')) {
-            overlay.classList.remove('active');
+    const closeModal = (overlay) => {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+    };
+
+    triggers.forEach(trigger => {
+        const modalId = trigger.getAttribute('data-modal-target');
+        const overlay = document.getElementById(modalId);
+        if (!overlay) return;
+
+        trigger.addEventListener('click', () => {
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const closeBtn = overlay.querySelector('.project-modal-close');
+        if (closeBtn) {
+            closeBtn.addEventListener('click', () => closeModal(overlay));
         }
+
+        overlay.addEventListener('click', (e) => {
+            if (e.target === overlay) {
+                closeModal(overlay);
+            }
+        });
     });
 
-    // Close on clicking overlay background
-    overlay.addEventListener('click', (e) => {
-        if (e.target === overlay) {
-            overlay.classList.remove('active');
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            document.querySelectorAll('.project-modal-overlay.active').forEach(closeModal);
         }
     });
 }

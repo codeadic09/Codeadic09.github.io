@@ -167,26 +167,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Project cards hover
-    document.querySelectorAll('.project-card').forEach(card => {
-        card.addEventListener('mouseenter', () => {
-            gsap.to(card, {
-                y: -10,
-                scale: 1.02,
-                duration: 0.3,
-                ease: 'power2.out'
-            });
-        });
-        card.addEventListener('mouseleave', () => {
-            gsap.to(card, {
-                y: 0,
-                scale: 1,
-                duration: 0.3,
-                ease: 'power2.out'
-            });
-        });
-    });
-
     // Experience items hover
     document.querySelectorAll('.experience-item').forEach(item => {
         item.addEventListener('mouseenter', () => {
